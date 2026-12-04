@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Language>
+	<Text Index="0"  Value="Config file not found! \nPlease reinstall client!" />
+	<Text Index="1"  Value="Launcher already in use." />
+	<Text Index="2"  Value="Image file don't exist" />
+	<Text Index="3"  Value="MU Launcher minimized!" />
+	<Text Index="4"  Value="Checking for updates..." />
+	<Text Index="5"  Value="OFFLINE" />
+	<Text Index="6"  Value="ONLINE" />
+	<Text Index="7"  Value="An error occurred while updating..." />
+	<Text Index="8"  Value="Failed to download! [{0}]" />
+	<Text Index="9"  Value="Preparation for renewal..." />
+	<Text Index="10" Value="Checking [{0}]..." />
+	<Text Index="11" Value="Loading: [{0}]" />
+	<Text Index="12" Value="Client updating in progress." />
+	<Text Index="13" Value="Check is over, you can start the game!" />
+	<Text Index="14" Value="Client is fully updated." />
+	<Text Index="15" Value="Launcher started, have a good game." />
+	<Text Index="16" Value="Screen Resolution" />
+	<Text Index="17" Value="Setting the resolution higher will result in better visual quality but requires high system requirements." />
+	<Text Index="18" Value="Window Mode" />
+	<Text Index="19" Value="Color Depth" />
+	<Text Index="20" Value="Higher color depth provides a wide range of color to use with higher quality rendering." />
+	<Text Index="21" Value="Min Color (16 bit)" />
+	<Text Index="22" Value="Max color (32 bit)" />
+	<Text Index="23" Value="Sound" />
+	<Text Index="24" Value="Check the box to enable sound." />
+	<Text Index="25" Value="Sound Effects" />
+	<Text Index="26" Value="Background Music" />
+	<Text Index="27" Value="Language" />
+	<Text Index="28" Value="Connect Server:" />
+	<Text Index="29" Value="Game Server:" />
+	<Text Index="30" Value="Server Time:" />
+	<Text Index="31" Value="WinMode" />
+	<Text Index="32" Value="News temporarily unavailable." />
+</Language>
