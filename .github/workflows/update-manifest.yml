@@ -7,7 +7,7 @@ on:
       - 'update.info'
       - 'version.txt'
       - '.github/workflows/update-manifest.yml'
-
+  workflow_dispatch:
 permissions:
   contents: write
 
